@@ -17,7 +17,7 @@ In this file, I experimented with:
 - Using `send()` to send values into a generator.
 - Understanding how generators pause and resume execution.
 
-### 2. `non_pyhon_code.py`
+### 2. `non_python_code.py`
 **Concept: Understanding Programming Logic**
 
 This file demonstrates the logical steps involved in preparing chai.
@@ -29,7 +29,7 @@ It helped me explore:
 - Understanding function calls.
 - Representing real-world processes through programming logic.
 
-### 3. `non_pthon shop.py`
+### 3. `non_python shop.py`
 **Concept: Introduction to Classes and Objects**
 
 In this file, I experimented with:
